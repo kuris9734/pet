@@ -1,0 +1,20 @@
+# 流马工作小助手 - 依赖包列表
+
+# GUI框架
+PySide6>=6.0.0
+
+# 打包工具（用于生成可执行文件）
+PyInstaller>=5.0.0
+
+# 图标生成工具（用于创建exe图标，可选）
+# Pillow>=8.0.0
+
+# 本地AI模型支持（可选，用于智能对话功能）
+# transformers>=4.30.0
+# torch>=2.0.0
+
+# 注意：本地AI功能需要额外安装：
+# pip install transformers torch
+# 
+# 首次使用需要下载模型（约1GB），请确保网络连接
+# 模型会自动从Hugging Face下载
